@@ -58,3 +58,8 @@ The analysis includes:
 ## Data Source
 
 World Bank Open Data API.
+## Project Data
+
+- [South African Economic Dataset](data/south_africa_economic_data.csv)
+- [Descriptive Statistics](data/descriptive_statistics.csv)
+
