@@ -50,16 +50,21 @@ The analysis includes:
 3. Unemployment trends.
 4. Real interest rate trends.
 5. Correlation analysis between economic indicators.
-
 ## Project Notebook
 
 [View the full Python analysis](notebooks/economic_analysis.ipynb)
 
-## Data Source
-
-World Bank Open Data API.
 ## Project Data
 
 - [South African Economic Dataset](data/south_africa_economic_data.csv)
 - [Descriptive Statistics](data/descriptive_statistics.csv)
 
+## Data Source
+
+[World Bank Open Data API](https://api.worldbank.org/)
+
+## Author
+
+**Avuyile Hombile**
+
+[GitHub Profile](https://github.com/hombileavuyile-star)
