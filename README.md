@@ -41,3 +41,20 @@ Missing observations are not treated as zero.
 Avuyile Hombile
 
 GitHub: https://github.com/hombileavuyile-star
+## Project Visualisations
+
+The analysis includes:
+
+1. South Africa's GDP growth trends.
+2. Inflation trends.
+3. Unemployment trends.
+4. Real interest rate trends.
+5. Correlation analysis between economic indicators.
+
+## Project Notebook
+
+[View the full Python analysis](notebooks/economic_analysis.ipynb)
+
+## Data Source
+
+World Bank Open Data API.
