@@ -1,48 +1,60 @@
-South African Economic Data Analysis 🇿🇦
+# South African Economic Data Analysis 🇿🇦
 
-Project Overview
+## Project Overview
 
-This project uses Python to analyse South Africa’s macroeconomic performance through economic indicators obtained from the World Bank API.
+This project uses Python to analyse South Africa's macroeconomic performance through economic indicators obtained from the World Bank API.
 
-Research Objectives
+## Research Objectives
 
-* Examine South Africa’s GDP growth.
-* Analyse inflation trends.
-* Investigate unemployment patterns.
-* Explore real interest rate movements.
-* Develop practical economic data analysis skills.
+- Examine South Africa's GDP growth.
+- Analyse inflation trends.
+- Investigate unemployment patterns.
+- Explore real interest rate movements.
+- Develop practical economic data analysis skills.
 
-Technologies Used
+## Technologies Used
 
-* Python
-* Pandas
-* Requests
-* Matplotlib
-* Seaborn
-* Jupyter Notebook
+- Python
+- Pandas
+- Requests
+- Matplotlib
+- Seaborn
+- Jupyter Notebook
 
-Data Source
+## Data Source
 
-World Bank – World Development Indicators
+[World Bank – World Development Indicators](https://api.worldbank.org/)
 
-Methodology
+## Methodology
 
 The project retrieves annual economic observations, cleans and organises data using Pandas, calculates descriptive statistics and produces time-series visualisations.
 
-Project Visualisations
+## Project Visualisations
 
 The analysis includes:
 
-* South Africa’s GDP growth trends.
-* Inflation trends.
-* Unemployment trends.
-* Real interest rate trends.
-* Correlation analysis between economic indicators.
+- South Africa's GDP growth trends.
+- Inflation trends.
+- Unemployment trends.
+- Real interest rate trends.
+- Correlation analysis between economic indicators.
+
 ## Project Notebook
 
-[View the full Python analysis](notebooks/economic_analysis.ipynb)
+[📓 View the full Python analysis](notebooks/economic_analysis.ipynb)
 
 ## Project Data
 
-- [South African Economic Dataset](data/south_africa_economic_data.csv)
-- [Descriptive Statistics](data/descriptive_statistics.csv)
+- [📊 South African Economic Dataset](data/south_africa_economic_data.csv)
+- [📈 Descriptive Statistics](data/descriptive_statistics.csv)
+
+## Limitations
+
+- This is a descriptive analysis. Correlation does not establish causation.
+- Missing observations are not treated as zero.
+
+## Author
+
+**Avuyile Hombile**
+
+[🌐 Visit my GitHub Profile](https://github.com/hombileavuyile-star)
