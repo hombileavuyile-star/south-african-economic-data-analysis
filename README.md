@@ -38,23 +38,11 @@ The analysis includes:
 * Unemployment trends.
 * Real interest rate trends.
 * Correlation analysis between economic indicators.
+## Project Notebook
 
-Project Notebook
+[View the full Python analysis](notebooks/economic_analysis.ipynb)
 
-View the full Python analysis
+## Project Data
 
-Project Data
-
-* South African Economic Dataset
-* Descriptive Statistics
-
-Limitations
-
-* This is a descriptive analysis. Correlation does not establish causation.
-* Missing observations are not treated as zero.
-
-Author
-
-Avuyile Hombile
-
-GitHub Profile
+- [South African Economic Dataset](data/south_africa_economic_data.csv)
+- [Descriptive Statistics](data/descriptive_statistics.csv)
